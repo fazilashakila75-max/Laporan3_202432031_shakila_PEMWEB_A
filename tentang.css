@@ -1,0 +1,149 @@
+/* tentang.css – Elemen spesifik halaman Tentang Saya
+   202432031 - SHAKILA FAZILA ADHAR */
+
+/* --- Hero Section --- */
+.hero {
+  background: linear-gradient(135deg, #12151f 0%, #1a1630 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 52px 24px 48px;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Avatar */
+.avatar-wrap {
+  position: relative;
+  flex-shrink: 0;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: var(--accent-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 3px solid var(--accent);
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.avatar-initials {
+  position: absolute;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  color: #fff;
+  pointer-events: none;
+}
+
+/* Hero text */
+.hero-name {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.hero-meta {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 10px;
+  letter-spacing: 0.02em;
+}
+
+.hero-bio {
+  font-size: 14px;
+  color: var(--text-muted);
+  max-width: 460px;
+  line-height: 1.7;
+}
+
+/* --- Skill Tags --- */
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  transition: transform var(--transition), box-shadow var(--transition);
+  cursor: default;
+}
+
+.tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+}
+
+.tag-blue   { background: #1a3a6e; color: #7eb8ff; border: 1px solid #2a5299; }
+.tag-green  { background: #133a21; color: #5fdb8a; border: 1px solid #1e6335; }
+.tag-purple { background: #2a1a52; color: #b89aff; border: 1px solid #4a2fa0; }
+.tag-orange { background: #3d2000; color: #ffab40; border: 1px solid #7a4400; }
+.tag-red    { background: #3a1010; color: #ff7b7b; border: 1px solid #7a2020; }
+
+/* --- Hope List --- */
+.hope-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hope-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  margin-top: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* --- Mobile --- */
+@media (max-width: 500px) {
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .hero-bio {
+    margin: 0 auto;
+  }
+
+  .skill-tags {
+    justify-content: center;
+  }
+
+  .hero-name {
+    font-size: 20px;
+  }
+}

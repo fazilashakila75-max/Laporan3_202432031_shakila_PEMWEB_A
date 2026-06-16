@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kalkulator Nilai Semester</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="kalkulator.css"/>
+</head>
+<body>
+
+  <!-- WATERMARK -->
+  <div class="watermark">202432031 – SHAKILA FAZILA ADHAR </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <span class="brand">KALKULATOR NILAI SEMESTER</span>
+    <ul class="nav-links">
+      <li><a href="index.html">Tentang Saya</a></li>
+      <li><a href="kalkulator.html" class="active">Kalkulator Nilai</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <!-- CALC CARD -->
+    <div class="card">
+      <h2 class="card-title">Kalkulator Nilai Akhir</h2>
+      <p class="card-sub">Masukkan tiga komponen nilai untuk menghitung nilai akhir dan grade.</p>
+
+      <!-- BOBOT -->
+      <div class="bobot-row">
+        <div class="bobot-item">
+          <span class="bobot-label">Tugas</span>
+          <span class="bobot-pct">30%</span>
+        </div>
+        <div class="bobot-item">
+          <span class="bobot-label">UTS</span>
+          <span class="bobot-pct">30%</span>
+        </div>
+        <div class="bobot-item">
+          <span class="bobot-label">UAS</span>
+          <span class="bobot-pct">40%</span>
+        </div>
+      </div>
+
+      <!-- ERROR -->
+      <p id="error-msg" class="error-msg" style="display:none;"></p>
+
+      <!-- INPUTS -->
+      <div class="form-group">
+        <label for="nilai-tugas">Nilai Tugas</label>
+        <input type="number" id="nilai-tugas" placeholder="Contoh: 80" min="0" max="100"/>
+      </div>
+      <div class="form-group">
+        <label for="nilai-uts">Nilai UTS</label>
+        <input type="number" id="nilai-uts" placeholder="Contoh: 75" min="0" max="100"/>
+      </div>
+      <div class="form-group">
+        <label for="nilai-uas">Nilai UAS</label>
+        <input type="number" id="nilai-uas" placeholder="Contoh: 80" min="0" max="100"/>
+      </div>
+
+      <button id="btn-hitung" class="btn-hitung">Hitung</button>
+
+      <!-- HASIL -->
+      <div id="hasil-wrap" class="hasil-wrap" style="display:none;">
+        <p class="hasil-label">Nilai Akhir</p>
+        <p id="hasil-nilai" class="hasil-nilai"></p>
+        <p class="hasil-label">Grade</p>
+        <span id="hasil-grade" class="hasil-grade"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="kalkulator.js"></script>
+</body>
+</html>
